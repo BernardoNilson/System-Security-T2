@@ -1,0 +1,20 @@
+{
+  "title": "Imagem gerada por IA - Demo C2PA",
+  "claim_generator_info": [
+    {"name": "Seguranca de Sistemas", "version": "1.0"}
+  ],
+  "alg": "es256",
+  "assertions": [
+    {
+      "label": "c2pa.actions.v2",
+      "data": {
+        "actions": [
+          {
+            "action": "c2pa.created",
+            "digitalSourceType": "http://cv.iptc.org/newscodes/digitalsourcetype/trainedAlgorithmicMedia"
+          }
+        ]
+      }
+    }
+  ]
+}
